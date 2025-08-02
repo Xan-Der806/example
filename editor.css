@@ -1,0 +1,63 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    }
+body{
+    background-image: url(images1/pexels-adrien-olichon-2387793.jpg);
+    background-size:cover;
+ background-repeat: no-repeat;
+    padding: 5px;
+    margin: 10px;
+    text-decoration-color: aliceblue;
+    }
+    .logo{
+        padding: 0%;
+        padding-left: 10px;
+        float: left;
+        color: goldenrod;
+        font-size: larger;
+        font-weight: 600;
+        font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        text-decoration: underline;
+    }
+
+.TEXT{
+        color: lightgray;
+        font-size: 100px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        font-weight: 500;
+        text-align: center;
+    }
+    .menu{
+       font: 400;
+       font-size: larger;
+       font-weight: 500;
+       text-decoration: none;
+       padding-bottom: 10px;
+       text-align: center;
+        }
+        
+nav{
+    margin: 30px;
+	background-color: #00000000;
+	display: grid;
+	place-items: center;
+    float: top;
+}
+nav ul{
+    list-style: none;
+}
+nav ul a {
+    margin:20px;
+    padding: 10px;
+    display:inline-block;
+    color: #FFFFFF;
+	font-size: 20px;
+    text-decoration: none;
+}
+nav ul a:hover{
+    background-color:#FFFFFF;
+	color: rgb(97, 93, 93);
+    margin: 5px;
+}

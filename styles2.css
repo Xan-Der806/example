@@ -1,0 +1,84 @@
+
+*{
+	margin: 0px;
+	border: none;
+}
+
+body{
+	background-color: gray; 
+	font-family: sans-serif;
+	padding: 10px 0;
+}
+
+nav{
+	background-color: black;
+	display:grid;
+	place-items: center;
+}
+nav ul{
+	list-style-type: none;
+}
+nav ul a{
+	display: inline-block;
+	padding: 16px;
+	text-decoration: none;
+	color: #ffffff;
+	transition: 0.2s ease-in;
+	font-size: 20px;
+}
+nav ul a:hover{
+	background-color: #323232;
+	color: white
+}
+.body2{
+	font-family: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace !important;
+	background-image: url(images1/brooke-lark-YSA1IRkGAsg-unsplash.jpg);
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+.list2{
+	list-style-type: none;
+}
+.blue 
+{
+	text-align: center;
+	color: black;
+	font-family: tahoma;
+}
+
+.box{
+	
+   height: 50px;
+   width: 200px;
+   padding:20px;
+   margin: 30px;
+   border: 10px solid black;
+   border-radius: 30px;
+   background-attachment: text;
+   background-color:black ;
+   background-image:url(images1/pertake.jpg); 
+}
+img :hover{
+	transform: scale(1.04);
+}
+div h3{
+ font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ color: #323232;
+	}
+	div img{
+		height:500px;
+		width: 700px;
+		padding: 0%;
+		margin: 0%;
+		background-color: #323232;
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	padding: 30px 20px;
+	grid-column-gap: 20px;
+	grid-row-gap: 30px;
+	}
+	div img: hover{
+		background color: #323232;
+		transform: scale(1.04);
+
+	}

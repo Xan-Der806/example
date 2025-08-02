@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>HOME</title>
+	<link rel="stylesheet" type="text/css" href="style3.css">
+</head>
+
+<div>
+<h3><marquee>WELCOME TO CODE BETTER</marquee></h3>
+</div>
+
+<class="background" id="background">
+		 <a href="Css.html">
+         CODE RIGHT
+		 </a>
+</body>
+</html>

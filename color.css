@@ -1,0 +1,95 @@
+*{
+margin: 0%;
+padding: 0%;
+box-sizing: border-box;
+}
+body{
+    background-color:rgb(243, 246, 247);
+    margin: 20px;
+    padding: 10px;
+}
+.container{
+    height: 400px;
+    width: 100%;
+    box-shadow: 2px 2px 3px #ffffff;
+    padding: 10px;
+    border-radius: 8px;
+    background-image: url(images1/bright.jpg);
+text-align: center;
+}
+.contain{
+    text-align: center;
+    background-color: white;
+}
+
+h1{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background-color: #0000004f;
+}
+h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color:rgba(231, 0, 0, 0.185);
+}
+p{
+    background-color: antiquewhite;
+}
+.fourteen{
+    background-color:darkblue;
+}
+.thirteen{
+    background-color: rgb(0, 17, 255);
+}
+.twelve{
+    background-color: rgb(43, 85, 223);
+}
+.eleven{
+    background-color: rgb(74, 125, 184);
+}
+.ten{
+    background-color:rgb(4, 138, 148) ;
+}
+.nine{
+    background-color:lightblue ;
+}
+.eight{
+    background-color: rgb(183, 204, 211);
+}
+.seven{
+    background-color: white;
+}
+.six{
+    background-color: rgb(250, 207, 220);
+}
+.five{
+    background-color: rgb(236, 147, 184);
+}
+.four{
+    background-color: rgb(173, 121, 129);
+}
+.three{
+    background-color: rgb(170, 87, 143);
+}
+.two{
+    background-color: rgb(155, 57, 122);
+}
+.one{
+    background-color: darkmagenta;
+}
+
+
+audio{
+    width: 500px;
+    height: 100px;
+    align-items: center;
+}
+.com{
+  font-size: 300%;
+  color: gray;
+}
+.home{
+    font-size: 250%;
+    color: grey;
+}
+.home{
+    padding: 50px;
+}

@@ -1,0 +1,42 @@
+*{
+	margin: 0px;
+	border: none;
+}
+body{
+	background-color: gray;
+	font-size: 10px;
+	font-family: sans-serif;
+	background-image:url(images1/andrea-badino-TRNuVIhb5PE-unsplash\ \(2\).jpg);
+	background-size:cover ;
+	background-repeat: no-repeat;
+}
+.background{
+	background-position: center;
+	background-size: cover;
+	padding: 400px;
+}
+.background a{
+	display: inline-block;
+	padding: 16px;
+	text-decoration: none;
+	color: #000000;
+	text-align: center;
+	font-family: "Bauhaus 93";
+	font-size: 90px;
+	transition: 0.4s ease-in;
+	background-color: #64646450;
+	border-radius: 30px
+}
+.background a:hover{
+	background-color: #00000030;
+	color: #FFFFFF;
+	border-radius: 15px;
+	transition: 0.4s ease-in;
+}
+.background div{
+	padding: 16px;
+	text-decoration: none;
+	color: black;
+	text-align: center;
+	font-family: "Bauhaus 93";
+	font-size: 20px;

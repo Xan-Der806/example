@@ -1,0 +1,105 @@
+*{
+	margin: 0;
+	padding: 0;
+	font-family:sans-serif;
+	box-sizing: border-box;
+}
+h1{
+	background-color: #323232;
+	text-align: center;
+	color:#ffffff;
+	padding: 20px;
+}
+nav{
+	background-color: #000000;
+	display: grid;
+	place-items: center;
+}
+nav ul{
+	list-style-type: none;
+}
+nav ul a{
+	display: inline-block;
+	padding: 16px;
+	text-decoration: none;
+	color: #FFFFFF;
+	transition: 0.2s ease-in;
+	font-size: 20px;
+}
+nav ul a:hover{
+	background-color: #006b8b;
+	color: white;
+}
+.items{
+	background-color: #323232;
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	padding: 30px 20px;
+	grid-column-gap: 20px;
+	grid-row-gap: 30px;
+}
+.item img{
+	width: 100%;
+	height: 300px;
+	object-fit: cover;
+	cursor: pointer;
+	transition: 0.2s ease;
+}
+.item img:hover{
+	transform: scale(1.04);
+}
+.item h4{
+	padding: 5px;
+	text-align: center;
+}
+.item button{
+	padding: 5px 30px;
+	border: none;
+	outline: none;
+	background-color: #000000;
+	color: white;
+	cursor: pointer;
+	border-radius: 8px;
+	font-size: 20px;
+	display: block;
+	margin: 0 auto;
+	transition: 0.2s all;
+	font-family: "Bauhaus 93";
+}
+.item button:hover{
+	transform: scale(1.07);
+	border-radius: 15px;
+}
+h4{
+	color: #FCFCFC;
+	font-style: oblique;
+}
+.footer{
+	background-color: #060606;
+	height: 200px;
+	width: auto;
+}
+.footer p {
+	width: 29%;
+	text-align: justify;
+	font-weight: lighter;
+	line-height: 25px;
+	float: left;
+	padding-left: 20px;
+	padding-right: 20px;
+	color: #FFFFFF;
+	font-family: tahoma;
+}
+.hers{
+	background-color: #06060670;
+}
+@media screen and (max-width: 1000px){
+	.items{
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+@media screen and (max-width: 720px){
+	.items{
+		grid-template-columns: repeat(1, 1fr);
+	}
+            
